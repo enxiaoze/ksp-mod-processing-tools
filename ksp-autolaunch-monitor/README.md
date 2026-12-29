@@ -1,5 +1,7 @@
 # KSP 自启动与运行监控修复 / KSP Auto-Launch & Run Monitoring
 
+> KSP 自启动与运行监控 / KSP auto-launch monitoring
+
 ## 中文说明
 
 把「启动游戏 → 加载存档 → 跑一遍 → 退出 → 看有没有异常」变成可重复、可量化、对真实存档零风险的自动化回归流程。
