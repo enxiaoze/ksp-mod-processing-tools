@@ -2,7 +2,7 @@
 
 > 一站式 KSP（坎巴拉太空计划）Mod 汉化技能：cfg 文本汉化 + 纯插件 DLL 字符串汉化 + KSP 官方 Localization 节点汉化，并内置「翻译记忆 / 汉化对照表」保障跨 Mod 翻译一致性。
 
-本包可直接拷贝到 WorkBuddy 的技能目录使用，所有脚本**自定位、无硬编码路径**，开箱即用。
+本包可直接拷贝到支持 `SKILL.md` 规范的 AI Agent 技能目录使用，所有脚本**自定位、无硬编码路径**，开箱即用。
 
 ---
 
@@ -60,14 +60,13 @@ KSP-Mod-汉化技能-分享包/
 
 ## 三、安装方法
 
-把整个 `KSP-Mod-汉化技能-分享包` 文件夹复制到 WorkBuddy 的**用户级技能目录**即生效：
+把整个 `KSP-Mod-汉化技能-分享包` 文件夹复制到所用 AI Agent 的**技能目录**即可：
 
 ```
-Windows:  C:\Users\<你的用户名>\.workbuddy\skills\KSP-Mod-汉化技能-分享包
-macOS/Linux: ~/.workbuddy/skills/KSP-Mod-汉化技能-分享包
+<Agent 技能目录>/KSP-Mod-汉化技能-分享包/
 ```
 
-重启 WorkBuddy 后，对话中输入「/ksp-mod-han-hua」或「汉化某 Mod」即可调用。
+按所用 Agent 的要求刷新技能列表或重启后，通过「汉化某 Mod」等自然语言指令调用，或按 `SKILL.md` 中定义的技能名调用。
 （技能名以 `SKILL.md` 的 `name` 字段为准；如需改短名，编辑 `SKILL.md` 顶部 frontmatter。）
 
 ---
