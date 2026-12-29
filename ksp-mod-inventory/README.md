@@ -1,5 +1,7 @@
 # KSP Mod 清单盘点与分类导出 / KSP Mod Inventory & Export
 
+> KSP Mod 清单盘点 / KSP mod inventory
+
 ## 中文说明
 
 一条命令把整套 KSP Mod 装机清单变成可查的分类表格。数据取自 CKAN 官方元数据，不靠猜。
