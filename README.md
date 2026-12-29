@@ -1,6 +1,6 @@
-# KSP WorkBuddy 技能集
+# KSP Mod 处理工具集
 
-《坎巴拉太空计划》（KSP）Mod 汉化与 Bug 修复相关的 WorkBuddy 自建技能，包含完整脚本、翻译词表与辅助工具。
+《坎巴拉太空计划》（KSP）Mod 汉化与 Bug 修复相关的工具与技能包，包含完整脚本、翻译词表与辅助工具。
 
 ## 包含技能
 
@@ -11,15 +11,11 @@
 | `ksp-mod-inventory` | KSP Mod 清单/盘点技能 |
 | `ksp自启动监控修复技能` | KSP 自动启动与运行监控修复技能 |
 
-## 安装方法
+## 使用方法
 
-将本仓库中的技能目录复制到 WorkBuddy 用户级技能目录即可：
+将所需技能目录复制到所用 AI Agent 的技能目录（保留 `SKILL.md` 及配套的 `scripts/`、`data/` 等目录），按各技能 `SKILL.md` 中的说明调用即可；部分 Agent 需要刷新技能列表或重启会话后生效。
 
-```bash
-cp -R <repo>/* ~/.workbuddy/skills/
-```
-
-复制后重启会话或刷新技能列表即可生效。
+本仓库的脚本均不依赖特定平台，按 `README.md` 与各技能 `SKILL.md` 中的依赖环境准备 Python / .NET 即可运行。
 
 ## 整理说明
 
