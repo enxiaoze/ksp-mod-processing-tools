@@ -1,5 +1,7 @@
 # KSP 故障修复 / KSP Bug Repair
 
+> KSP 故障修复 / KSP bug repair
+
 ## 中文说明
 
 把「KSP 闪退 / mod 崩溃」从凭感觉乱试变成「读日志 → 定根因 → 选路径 → 可逆修复」的可复用流程。
