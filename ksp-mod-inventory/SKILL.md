@@ -113,7 +113,7 @@ manual = [d for d in os.listdir(gamedata) if d.lower() not in owned]
 
 未收录的 mod 会填「（待补译）」并在控制台列出 identifier，便于增量补译 —— **不要静默跳过**。
 
-翻译风格与 `ksp-mod-han-hua` 技能的术语保持一致（零件/座舱内视角（IVA）/机库（VAB/SPH）/
+翻译风格与 `ksp-mod-localization` 技能的术语保持一致（零件/座舱内视角（IVA）/机库（VAB/SPH）/
 小绿人/变轨速度（Delta-V）/航天中心（KSC）/原版），JSON 内 `_meta.glossary` 存了对照词表。
 
 ## 使用

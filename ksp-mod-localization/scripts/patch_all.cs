@@ -1,0 +1,13 @@
+
+using System; using System.Collections.Generic; using System.IO; using System.Text; using System.Text.RegularExpressions;
+using dnlib.DotNet; using dnlib.DotNet.Emit;
+class P {
+static Dictionary<string,string> T=new Dictionary<string,string>(); static Dictionary<string,string> TA=new Dictionary<string,string>();
+static HashSet<string> memberNames=new HashSet<string>();
+static void LoadDict(string p,Dictionary<string,string> d){string txt=File.ReadAllText(p);var m=new Regex("\"((?:[^\"\\\\]|\\\\.)*)\"\\s*:\\s*\"((?:[^\"\\\\]|\\\\.)*)\"");foreach(Match x in m.Matches(txt)){string k=Regex.Unescape(x.Groups[1].Value);string v=Regex.Unescape(x.Groups[2].Value);d[k]=v;}}
+static void Bmn(ModuleDefMD mod){foreach(TypeDef t in mod.GetTypes()){if(!string.IsNullOrEmpty((string)t.Name))memberNames.Add(t.Name);foreach(FieldDef f in t.Fields)if(!string.IsNullOrEmpty((string)f.Name))memberNames.Add(f.Name);foreach(MethodDef me in t.Methods)if(!string.IsNullOrEmpty((string)me.Name))memberNames.Add(me.Name);foreach(PropertyDef p in t.Properties)if(!string.IsNullOrEmpty((string)p.Name))memberNames.Add(p.Name);foreach(EventDef e in t.Events)if(!string.IsNullOrEmpty((string)e.Name))memberNames.Add(e.Name);}}
+static void HA(CustomAttribute ca,ref int n){foreach(var na in ca.NamedArguments){if(na.Value!=null){string v=na.Value.ToString();if(TA.ContainsKey(v)){na.Value=TA[v];n++;}}}for(int i=0;i<ca.ConstructorArguments.Count;i++){var cg=ca.ConstructorArguments[i];if(cg.Value!=null){string v=cg.Value.ToString();if(TA.ContainsKey(v)){ca.ConstructorArguments[i]=new dnlib.DotNet.CAArgument(cg.Type,TA[v]);n++;}}}}
+static void Main(string[] a){LoadDict(a[1],T);LoadDict(a[2],TA);byte[] b=File.ReadAllBytes(a[0]);ModuleDefMD m=ModuleDefMD.Load(b);Bmn(m);
+int nl=0;foreach(TypeDef t in m.GetTypes())foreach(MethodDef me in t.Methods){if(!me.HasBody)continue;foreach(Instruction i in me.Body.Instructions){if(i.OpCode==OpCodes.Ldstr){string s=i.Operand as string;if(s==null)continue;if(T.ContainsKey(s)){i.Operand=T[s];nl++;continue;}if(memberNames.Contains(s))continue;}}}
+int na_=0;foreach(TypeDef t in m.GetTypes()){foreach(FieldDef f in t.Fields)foreach(CustomAttribute ca in f.CustomAttributes)HA(ca,ref na_);foreach(PropertyDef p in t.Properties)foreach(CustomAttribute ca in p.CustomAttributes)HA(ca,ref na_);foreach(MethodDef me in t.Methods){foreach(CustomAttribute ca in me.CustomAttributes)HA(ca,ref na_);foreach(ParamDef pd in me.ParamDefs)foreach(CustomAttribute ca in pd.CustomAttributes)HA(ca,ref na_);}}
+using(var ms=new MemoryStream()){m.Write(ms);byte[] ob=ms.ToArray();var so=Console.OpenStandardOutput();so.Write(ob,0,ob.Length);so.Flush();}Console.Error.WriteLine("Patched ldstr="+nl+" attr="+na_);}}

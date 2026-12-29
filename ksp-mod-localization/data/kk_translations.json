@@ -1,0 +1,2252 @@
+[
+{
+"en": "Test for GrasCam",
+"zh": "草地相机测试",
+"field": "title",
+"cfg": "FreeStatics\\KKflagDemo\\AutoGrasDemo.cfg"
+},
+{
+"en": "GrasDemo A billboard featuring your underground Color as gras",
+"zh": "GrasDemo 展示地下草地颜色的广告牌",
+"field": "description",
+"cfg": "FreeStatics\\KKflagDemo\\AutoGrasDemo.cfg"
+},
+{
+"en": "Billboard with mission flag",
+"zh": "任务旗帜广告牌",
+"field": "title",
+"cfg": "FreeStatics\\KKflagDemo\\KKflagDemo.cfg"
+},
+{
+"en": "KKflagDemo A billboard featuring your mission flag",
+"zh": "KKflagDemo 展示任务旗帜的广告牌",
+"field": "description",
+"cfg": "FreeStatics\\KKflagDemo\\KKflagDemo.cfg"
+},
+{
+"en": "Test for AdvTexture",
+"zh": "高级纹理测试",
+"field": "title",
+"cfg": "FreeStatics\\KKflagDemo\\TextureDemo.cfg"
+},
+{
+"en": "AdvTexture billboard featuring your underground Color as gras",
+"zh": "AdvTexture 展示地下草地颜色的广告牌",
+"field": "description",
+"cfg": "FreeStatics\\KKflagDemo\\TextureDemo.cfg"
+},
+{
+"en": "Runway Aim Point",
+"zh": "跑道瞄准点",
+"field": "title",
+"cfg": "FreeStatics\\RunwayMarkings\\aimpoint.cfg"
+},
+{
+"en": "Pilots aim to it",
+"zh": "飞行员以此作为降落瞄准目标",
+"field": "description",
+"cfg": "FreeStatics\\RunwayMarkings\\aimpoint.cfg"
+},
+{
+"en": "Runway Displacement Mark",
+"zh": "跑道位移标记",
+"field": "title",
+"cfg": "FreeStatics\\RunwayMarkings\\displacement.cfg"
+},
+{
+"en": "Pilots should not land here",
+"zh": "此处禁止降落",
+"field": "description",
+"cfg": "FreeStatics\\RunwayMarkings\\displacement.cfg"
+},
+{
+"en": "Runway Fixed 1500ft Marking",
+"zh": "跑道 1500 英尺固定标记",
+"field": "title",
+"cfg": "FreeStatics\\RunwayMarkings\\fixed1500.cfg"
+},
+{
+"en": "Suits 30m-wide runways",
+"zh": "适用于 30 米宽跑道",
+"field": "description",
+"cfg": "FreeStatics\\RunwayMarkings\\fixed1500.cfg"
+},
+{
+"en": "Runway Fixed 500ft Marking",
+"zh": "跑道 500 英尺固定标记",
+"field": "title",
+"cfg": "FreeStatics\\RunwayMarkings\\fixed500.cfg"
+},
+{
+"en": "Suits 30m-wide runways",
+"zh": "适用于 30 米宽跑道",
+"field": "description",
+"cfg": "FreeStatics\\RunwayMarkings\\fixed500.cfg"
+},
+{
+"en": "Automatic Runway Heading Marking",
+"zh": "自动跑道航向标记",
+"field": "title",
+"cfg": "FreeStatics\\RunwayMarkings\\kourseXX.cfg"
+},
+{
+"en": "Pilots line up to it",
+"zh": "飞行员对准它完成进场",
+"field": "description",
+"cfg": "FreeStatics\\RunwayMarkings\\kourseXX.cfg"
+},
+{
+"en": "Runway Threshold Marking 6",
+"zh": "跑道入口标记 6",
+"field": "title",
+"cfg": "FreeStatics\\RunwayMarkings\\threshold6.cfg"
+},
+{
+"en": "Suits 30m-wide runways",
+"zh": "适用于 30 米宽跑道",
+"field": "description",
+"cfg": "FreeStatics\\RunwayMarkings\\threshold6.cfg"
+},
+{
+"en": "Runway Threshold Marking",
+"zh": "跑道入口标记",
+"field": "title",
+"cfg": "FreeStatics\\RunwayMarkings\\threshold8.cfg"
+},
+{
+"en": "Suits 30m-wide runways",
+"zh": "适用于 30 米宽跑道",
+"field": "description",
+"cfg": "FreeStatics\\RunwayMarkings\\threshold8.cfg"
+},
+{
+"en": "Sound Cube 500m + 250m falloff range",
+"zh": "音效立方体（500 米 + 250 米衰减范围）",
+"field": "title",
+"cfg": "FreeStatics\\SoundCube\\SoundCube.cfg"
+},
+{
+"en": "A Transparent box which can be scaled to size the area where sound should be heared",
+"zh": "一个可缩放的透明立方体，用于设定声音可被听到的区域大小",
+"field": "description",
+"cfg": "FreeStatics\\SoundCube\\SoundCube.cfg"
+},
+{
+"en": "Universal Spawn Point",
+"zh": "通用出生点",
+"field": "title",
+"cfg": "FreeStatics\\UniversalSpawnPoint\\UniversalSpawnPoint.cfg"
+},
+{
+"en": "A universal spawn point. Place this under terrain and activate it as a launch site. Can be made invisible.",
+"zh": "通用出生点：放置于地形下方并激活，即可作为发射点使用；可设为不可见。",
+"field": "description",
+"cfg": "FreeStatics\\UniversalSpawnPoint\\UniversalSpawnPoint.cfg"
+},
+{
+"en": "Water Surface Round 50x100",
+"zh": "圆形水面 50x100",
+"field": "title",
+"cfg": "FreeStatics\\WaterSurfaces\\WaterSurfaceRound.cfg"
+},
+{
+"en": "A simple round water surface (50m, 100m deep)",
+"zh": "简单的圆形水面（直径 50 米，深 100 米）",
+"field": "description",
+"cfg": "FreeStatics\\WaterSurfaces\\WaterSurfaceRound.cfg"
+},
+{
+"en": "Water Surface Square 50x50x100",
+"zh": "方形水面 50x50x100",
+"field": "title",
+"cfg": "FreeStatics\\WaterSurfaces\\WaterSurfaceSquare.cfg"
+},
+{
+"en": "A simple square water surface (50x50m, 100m deep)",
+"zh": "简单的方形水面（50x50 米，深 100 米）",
+"field": "description",
+"cfg": "FreeStatics\\WaterSurfaces\\WaterSurfaceSquare.cfg"
+},
+{
+"en": "Launch Vessel",
+"zh": "发射飞行器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "select seat",
+"zh": "选择座位",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "All stored Vessels",
+"zh": "所有已存储飞行器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Select a Editor mode",
+"zh": "选择编辑器模式",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Editor Mode",
+"zh": "编辑器模式",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Show nearby groups",
+"zh": "显示附近分组",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Spawn new group",
+"zh": "生成新分组",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Group Toolbar",
+"zh": "分组工具栏",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Color Selector",
+"zh": "颜色选择器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "show models",
+"zh": "显示模型",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "show nearby instances",
+"zh": "显示附近实例",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Instance Toolbar",
+"zh": "实例工具栏",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Grass Color Editor",
+"zh": "草地颜色编辑器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "select preset",
+"zh": "选择预设",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Pick Surface Color",
+"zh": "选取表面颜色",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Grass Color : ",
+"zh": "草地颜色：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Tarmac Color : ",
+"zh": "停机坪颜色：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Tarmac Tiling: U: ",
+"zh": "停机坪平铺：U：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Tarmac Random",
+"zh": "停机坪随机",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Tarmac GrayScale",
+"zh": "停机坪灰度",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Third Texture",
+"zh": "第三贴图",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Third Texture Tiling: ",
+"zh": "第三贴图平铺：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Third Color : ",
+"zh": "第三颜色：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Fourth Texture",
+"zh": "第四贴图",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Fourth Texture Tiling: ",
+"zh": "第四贴图平铺：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Fourth Color : ",
+"zh": "第四颜色：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No Grass Mod Found",
+"zh": "未找到草地模块",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "no texture",
+"zh": "无贴图",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Grass Editor",
+"zh": "草地编辑器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "All Models",
+"zh": "所有模型",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Model selected: ",
+"zh": "已选模型：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Model List",
+"zh": "模型列表",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "show nearby maps",
+"zh": "显示附近地图",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "spawn new map",
+"zh": "生成新地图",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Terrain Toolbar",
+"zh": "地形工具栏",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Show Stored Vessels",
+"zh": "显示已存储飞行器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Repair All Buildings",
+"zh": "修复所有建筑",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Kerbal Konstructs Base Manager",
+"zh": "Kerbal Konstructs 基地管理器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Refueling Station",
+"zh": "补给站",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Mod Editor",
+"zh": "模组编辑器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Out of Range",
+"zh": "超出范围",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Reference System: ",
+"zh": "参考系统：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Back / Forward:",
+"zh": "后退 / 前进：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Left / Right:",
+"zh": "左 / 右：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Group Editor",
+"zh": "分组编辑器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Enter new Name: ",
+"zh": "输入新名称：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Editor Mode: ",
+"zh": "编辑器模式：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Static offset",
+"zh": "静态偏移",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "West / East :",
+"zh": "西 / 东：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "South / North:",
+"zh": "南 / 北：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Position out of range, reverting changes.",
+"zh": "位置超出范围，正在撤销更改。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "SeaLevel as Reference:",
+"zh": "以海平面为参考：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Destroy Group",
+"zh": "销毁分组",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Adding Color to List",
+"zh": "添加颜色到列表",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Select an Preset",
+"zh": "选择预设",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Select Preset",
+"zh": "选择预设",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Edit Color",
+"zh": "编辑颜色",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Grass Texture: ",
+"zh": "草地贴图：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Apply & Close",
+"zh": "应用并关闭",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "GrasColorUI: Texture not found: ",
+"zh": "GrasColorUI：未找到贴图：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "GrasColor UI",
+"zh": "草地颜色界面",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Select a Preset",
+"zh": "选择预设",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "main camera pivot",
+"zh": "主相机轴心",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "MapDecalEditor UI initialized",
+"zh": "地图贴花编辑器界面已初始化",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "MapDecal Editor",
+"zh": "地图贴花编辑器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Down / Up:",
+"zh": "下 / 上：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Placement order:",
+"zh": "放置顺序：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Snap Surface",
+"zh": "吸附表面",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Absolut offset:",
+"zh": "绝对偏移：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Height Map",
+"zh": "高度图",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Color Map",
+"zh": "颜色图",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Remove the Scatter Objects (trees/rocks)",
+"zh": "移除散布物体（树木/岩石）",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Apply & Save",
+"zh": "应用并保存",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Saved changes to this object.",
+"zh": "已保存对此对象的更改。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "discarding changes",
+"zh": "放弃更改",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Delete Instance",
+"zh": "删除实例",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Facility Editor",
+"zh": "设施编辑器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Facility Type: ",
+"zh": "设施类型：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Cancel - No change",
+"zh": "取消 - 无更改",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Save Facility",
+"zh": "保存设施",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Applied changes to object.",
+"zh": "已应用对对象的更改。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Add Resources",
+"zh": "添加资源",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Buying mult: ",
+"zh": "买入倍数：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "can be bought: ",
+"zh": "可买入：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Selling mult: ",
+"zh": "卖出倍数：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "can be sold: ",
+"zh": "可卖出：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Antenna Range: ",
+"zh": "天线范围：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Max craft weight: ",
+"zh": "最大飞行器重量：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Max no. of craft: ",
+"zh": "最大飞行器数量：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Max LiquidFuel: ",
+"zh": "最大液氧：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Max Oxidizer: ",
+"zh": "最大氧化剂：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Max Monoprop: ",
+"zh": "最大单组元推进剂：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Open Cost: ",
+"zh": "开放费用：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Default State: ",
+"zh": "默认状态：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Max Funds: ",
+"zh": "最大资金：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Max Science: ",
+"zh": "最大科学值：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Max Staff: ",
+"zh": "最大员工：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Production Rate: ",
+"zh": "生产效率：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Launchsite Editor",
+"zh": "发射场编辑器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Site Name: ",
+"zh": "站点名称：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Max Vessel Length: ",
+"zh": "最大飞行器长度：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Max Vessel Width: ",
+"zh": "最大飞行器宽度：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Max Vessel Height: ",
+"zh": "最大飞行器高度：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Max Vessel Mass: ",
+"zh": "最大飞行器质量：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Max Vessel Parts: ",
+"zh": "最大飞行器部件数：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "SpaceCenter Camera rotation: ",
+"zh": "航天中心相机旋转：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Site Category: ",
+"zh": "站点类别：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Site Type: ",
+"zh": "站点类型：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Toogle positioning behavior:",
+"zh": "切换定位行为：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Close Value: ",
+"zh": "关闭值：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Site is hidden: ",
+"zh": "站点已隐藏：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "ILS/HSI on (NavUtilities)",
+"zh": "ILS/HSI 已开启（导航工具）",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Creating LaunchSite",
+"zh": "正在创建发射场",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Cam Setup failed",
+"zh": "相机设置失败",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Tracking Stations",
+"zh": "追踪站",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Recovery Bases",
+"zh": "回收基地",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Base Selected: ",
+"zh": "已选基地：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "window heigt: ",
+"zh": "窗口高度：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No Model named ",
+"zh": "未找到名为 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": " found as defined in: ",
+"zh": " 中定义：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Generated by Kerbal Konstructs",
+"zh": "由 Kerbal Konstructs 生成",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Generated by KerbalKonstructs",
+"zh": "由 KerbalKonstructs 生成",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Window not found: ",
+"zh": "未找到窗口：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "UI2.WindowManager2 initialized",
+"zh": "UI2.WindowManager2 已初始化",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Creating Directory: ",
+"zh": "正在创建目录：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No Directory found",
+"zh": "未找到目录",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No file found",
+"zh": "未找到文件",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No Node Found",
+"zh": "未找到节点",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Action from the KSC",
+"zh": "来自航天中心的动作",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Base Manager",
+"zh": "基地管理器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "no Stored Vessel found:",
+"zh": "未找到已存储飞行器：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "SpaceCenter created: ",
+"zh": "已创建航天中心：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "SpaceCenter removed: ",
+"zh": "已移除航天中心：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Resource not found: ",
+"zh": "未找到资源：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No Local GroupCenter found. Create one, then try again",
+"zh": "未找到本地分组中心。请先创建一个，然后重试",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Statics Editor",
+"zh": "静态物体编辑器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Spawn New",
+"zh": "生成新物体",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Local Instances",
+"zh": "本地实例",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Edit MapDecals",
+"zh": "编辑地图贴花",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Edit Groups",
+"zh": "编辑分组",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Export everyting into zip files",
+"zh": "将所有内容导出为 zip 文件",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Save all new and edited instances.",
+"zh": "保存所有新建和编辑过的实例。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Saved all changes to all objects.",
+"zh": "已保存对所有对象的更改。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Spawn an instance of this static.",
+"zh": "生成此静态物体的一个实例。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "first a Local Group Center",
+"zh": "首先需要一个本地分组中心",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No Local Group found",
+"zh": "未找到本地分组",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Create and place a local Group, then try again!",
+"zh": "请先创建并放置一个本地分组，然后重试！",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Edit Model Config",
+"zh": "编辑模型配置",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Filter by ",
+"zh": "按 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Apply Filter.",
+"zh": "应用筛选。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Remove Filter.",
+"zh": "移除筛选。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Default Grass Preset: ",
+"zh": "默认草地预设：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Load Preset",
+"zh": "加载预设",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Edit this instance.",
+"zh": "编辑此实例。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Set as snap target.",
+"zh": "设为吸附目标。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Spawn new MapDecal",
+"zh": "生成新地图贴花",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No MapDecalInstance created",
+"zh": "未创建地图贴花实例",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "MapDecal Editor spawned",
+"zh": "已生成地图贴花编辑器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Edit this Group.",
+"zh": "编辑此分组。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Spawn new Group",
+"zh": "生成新分组",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No Group created",
+"zh": "未创建分组",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Group Editor spawned",
+"zh": "已生成分组编辑器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "active Group:",
+"zh": "活动分组：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": " not set",
+"zh": " 未设置",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Set Active Group",
+"zh": "设为活动分组",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Select active Group",
+"zh": "选择活动分组",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "clone group to active",
+"zh": "克隆分组到活动",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Select Group to Clone",
+"zh": "选择要克隆的分组",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No RootObject found",
+"zh": "未找到根对象",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Member of Group: ",
+"zh": "所属分组：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Assigned Staff: ",
+"zh": "已分配员工：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Facility is full.",
+"zh": "设施已满。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Insufficient funds to hire staff!",
+"zh": "资金不足，无法雇佣员工！",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "This facility must have at least one caretaker.",
+"zh": "此设施必须至少有一名看护者。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": " Cost to hire next kerbal: ",
+"zh": "雇佣下一名 Kerbal 的费用：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": " Refund for firing: ",
+"zh": "解雇退款：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": " funds. Rep lost: ",
+"zh": " 资金。声望损失：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Facility is fully staffed.",
+"zh": "设施员工已满。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No unassigned staff available.",
+"zh": "没有可用的未分配员工。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No facility with available staff is nearby.",
+"zh": "附近没有可用员工的设施。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "An open facility must have one resident caretaker.",
+"zh": "开放的设施必须有一名常驻看护者。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "This facility does not require staff assigned to it.",
+"zh": "此设施无需分配员工。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Open for \n",
+"zh": "开放\n",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Insufficient funds to open this facility!",
+"zh": "资金不足，无法开放此设施！",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Close for \n",
+"zh": "关闭\n",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "NO TARGET",
+"zh": "无目标",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Facility Manager",
+"zh": "设施管理器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Ground Station",
+"zh": "地面站",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "This facility carries out research and generates Science.",
+"zh": "此设施进行研究并产出科学值。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "This facility can be a GroundStation for RemoteTech/CommNet",
+"zh": "此设施可作为 RemoteTech/CommNet 的地面站",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "You can buy and sell Resources here",
+"zh": "你可以在此买卖资源",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "You can store Resources here",
+"zh": "你可以在此存储资源",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No instance selected and editor is open --> Closing it",
+"zh": "未选择实例且编辑器已打开 --> 正在关闭",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Instance Editor",
+"zh": "实例编辑器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Copy Position",
+"zh": "复制位置",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Paste Position",
+"zh": "粘贴位置",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Snap to Target",
+"zh": "吸附到目标",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No Snaptarget selected",
+"zh": "未选择吸附目标",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Group Center",
+"zh": "分组中心",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Selected Variant: ",
+"zh": "已选变体：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Back / Fwd:",
+"zh": "后退 / 前进：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Snap to Terrain",
+"zh": "吸附到地形",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Zero Rotation",
+"zh": "零旋转",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "allign UP to GroupCenter Up-vector",
+"zh": "将上方向对齐到分组中心上向量",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "alling UP to Position-Up",
+"zh": "将上方向对齐到位置上方",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Model Scale: ",
+"zh": "模型缩放：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Set Group: ",
+"zh": "设置分组：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Select a new Group",
+"zh": "选择新分组",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Enable Colliders",
+"zh": "启用碰撞体",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Spawned duplicate ",
+"zh": "已生成副本 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Static will show up on anomaly scanners",
+"zh": "静态物体将显示在异常扫描器上",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Revert changes",
+"zh": "撤销更改",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "setting Group from ",
+"zh": "正在设置分组自 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "LastSideUsed is invalid, trying default",
+"zh": "LastSideUsed 无效，尝试默认",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Launchsite Selector",
+"zh": "发射场选择器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Only Favourites",
+"zh": "仅收藏",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Current Launchsite: KSC Runway",
+"zh": "当前发射场：KSC 跑道",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Current Launchsite: KSC LaunchPad",
+"zh": "当前发射场：KSC 发射台",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Current Launchsite: ",
+"zh": "当前发射场：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Set as Launchsite",
+"zh": "设为发射场",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Set as Default",
+"zh": "设为默认",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": " has been set as the default",
+"zh": " 已被设为默认",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Use Default",
+"zh": "使用默认",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Loading Prefab: assets/kkcolorpicker.prefab",
+"zh": "正在加载预制体：assets/kkcolorpicker.prefab",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Return String: ",
+"zh": "返回字符串：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No Titel Set",
+"zh": "未设置标题",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No Log",
+"zh": "无日志",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "CreateFromLaunchsite failed because staticObject is null.",
+"zh": "CreateFromLaunchsite 失败，因为 staticObject 为空。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Lower Assembly",
+"zh": "下部组件",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Satellite Dish",
+"zh": "卫星天线",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No Group Found and no position found to create a Group: ",
+"zh": "未找到分组且没有用于创建分组的位置：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Creating a new Group Center: ",
+"zh": "正在创建新分组中心：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Creating a new local GroupCenter on: ",
+"zh": "正在本地创建新分组中心于：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "New GroupCenter Created: ",
+"zh": "已创建新分组中心：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Mouse X",
+"zh": "鼠标 X",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Mouse Y",
+"zh": "鼠标 Y",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Mouse ScrollWheel",
+"zh": "鼠标滚轮",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Resetting to: ",
+"zh": "重置为：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Resetting to KSC",
+"zh": "重置为 KSC",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Fixed the \"warp to next morning\" button: ",
+"zh": "已修复“跳到次日早晨”按钮：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "The hidden KSC2",
+"zh": "隐藏的 KSC2",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "KK ATC",
+"zh": "KK 空中交通管制",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "You have entered the airspace of ",
+"zh": "你已进入 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": " Air Traffic Control out.",
+"zh": " 空中交通管制结束。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "You are now leaving the airspace of ",
+"zh": "你正在离开 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": ". Safe journey. ",
+"zh": "。旅途平安。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Setting LaunchSite to ",
+"zh": "正在将发射场设为 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "LaunchSite is broken",
+"zh": "发射场已损坏",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Cannot spawn 3dModel of Instance: ",
+"zh": "无法生成实例的 3D 模型：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": " does not exist in ",
+"zh": " 不存在于 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": " could not be loaded in ",
+"zh": " 无法在 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "cannot load ",
+"zh": "无法加载 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "LegacySpawnInstance called for ",
+"zh": "已为 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": " to scanable Objects",
+"zh": " 到可扫描物体",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Duplicate UUID generated. You should play lottery",
+"zh": "生成了重复 UUID。你该去买彩票了",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Shock and Horror! We cannot find at least ourself in our own group",
+"zh": "震惊！我们在自己的分组中竟找不到自己",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No GroupCenter found with name: ",
+"zh": "未找到名为 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "duplicate model name: ",
+"zh": "重复模型名称：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": " . This might be OK.",
+"zh": " 。这可能没问题。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No StaticModel found with name: ",
+"zh": "未找到名为 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Transform not found: ",
+"zh": "未找到变换：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Set Method Params: ",
+"zh": "设置方法参数：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Returning tag (cached): ",
+"zh": "返回标签（已缓存）：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Returning tag (uncached): ",
+"zh": "返回标签（未缓存）：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Cam created",
+"zh": "已创建相机",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No CamObject was created",
+"zh": "未创建相机对象",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "NO raycast hit",
+"zh": "射线未命中",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No Raycast material found",
+"zh": "未找到射线材质",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No renderer found",
+"zh": "未找到渲染器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No LowTex found",
+"zh": "未找到低模贴图",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "LaunchSitecontroller not found",
+"zh": "未找到发射场控制器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "DebugDrawer starting",
+"zh": "调试绘制器启动中",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "EndOfFrameDrawing Exception",
+"zh": "帧末绘制异常",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Selected Vessel: ",
+"zh": "已选飞行器：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Saving group ",
+"zh": "正在保存分组 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": " in savegame",
+"zh": " 到存档",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Saving decal ",
+"zh": "正在保存贴花 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "KSC Default",
+"zh": "KSC 默认",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "KK Launch Size Check",
+"zh": "KK 发射尺寸检查",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Max allowed size is ",
+"zh": "允许的最大尺寸为 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "m x ",
+"zh": "米 x ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "\nVessel size: ",
+"zh": "\n飞行器尺寸：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Craft is too big for: ",
+"zh": "飞行器对于 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "KK Vessel Mass Check",
+"zh": "KK 飞行器质量检查",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Max allowed Mass is ",
+"zh": "允许的最大质量为 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "t\nVessel Mass: ",
+"zh": "吨\n飞行器质量：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Craft is too heavy for: ",
+"zh": "飞行器对于 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "KK Vessel Part Check",
+"zh": "KK 飞行器部件检查",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Max allowed parts are ",
+"zh": "允许的最大部件数为 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "\nVessel part count: ",
+"zh": "\n飞行器部件数：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Craft is too complex for: ",
+"zh": "飞行器对于 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Trying to bring the vessel back to the spawn point.",
+"zh": "正在将飞行器送回出生点。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Let the fun begin",
+"zh": "乐趣开始",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Cannot roll craft out. Clear the way first!",
+"zh": "无法推出飞行器。请先清空通道！",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Store Vessel",
+"zh": "存储飞行器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Vessel too heavy: ",
+"zh": "飞行器过重：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Hangar is Full!",
+"zh": "机库已满！",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": " too far away to store your craft!",
+"zh": " 距离过远，无法存储你的飞行器！",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Create a Waypoint",
+"zh": "创建航点",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Open BaseManager",
+"zh": "打开基地管理器",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "choose action",
+"zh": "选择动作",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Selected launchsite is ",
+"zh": "已选发射场为 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Inflight Base Boss",
+"zh": "飞行中基地管理",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Flight Tools",
+"zh": "飞行工具",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Landing Guide ",
+"zh": "着陆引导 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Selected Base",
+"zh": "已选基地",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No base's beacon in range at this altitude.",
+"zh": "在此高度范围内没有基地信标。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No nearest base found.",
+"zh": "未找到最近的基地。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Nearest Base: ",
+"zh": "最近基地：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "NGS set to ",
+"zh": "导航已设为 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Base Status",
+"zh": "基地状态",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Open Base for ",
+"zh": "开放基地 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Insufficient funds to open this site!",
+"zh": "资金不足，无法开放此站点！",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Base is Open",
+"zh": "基地已开放",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Base cannot be opened or closed",
+"zh": "基地无法开放或关闭",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Operational Facilities",
+"zh": "运营中的设施",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No facilities within 5000m",
+"zh": "5000米内没有设施",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Nearby facilities can only be shown when landed.",
+"zh": "附近设施仅在地表时显示。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Other Features",
+"zh": "其他功能",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Start Air Racing!",
+"zh": "开始空中竞速！",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Basic Orbital Data",
+"zh": "基础轨道数据",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Orbital Data",
+"zh": "轨道数据",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Cross a start line to begin a race.",
+"zh": "穿过起跑线以开始竞速。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Distance to Start Line: ",
+"zh": "到起跑线距离：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Cannot find any start lines.",
+"zh": "找不到任何起跑线。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Race Time: ",
+"zh": "竞速时间：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Next Gate: ",
+"zh": "下一门：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Distance to Next Gate: ",
+"zh": "到下一门距离：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Final Stretch!",
+"zh": "最后冲刺！",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Distance to Finish Line: ",
+"zh": "到终点线距离：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Cannot find any finish lines.",
+"zh": "找不到任何终点线。",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "!!! FINISHED !!!",
+"zh": "！！！完成！！！",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Save Race Results",
+"zh": "保存竞速结果",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Feature still WIP",
+"zh": "功能仍在开发中",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Race Again!",
+"zh": "再次竞速！",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "I'm done racing!",
+"zh": "我不竞速了！",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "StaticDatabase.updateCache(): vPlayerPos is still v3.zero ",
+"zh": "StaticDatabase.updateCache()：vPlayerPos 仍为 v3.zero ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "You discovered the bases at: ",
+"zh": "你发现了位于 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "deleted GroupCenter: ",
+"zh": "已删除分组中心：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Cannot find variant: ",
+"zh": "未找到变体：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": " on model ",
+"zh": " 于模型 ",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "No Part found for collider: ",
+"zh": "未找到碰撞体对应的部件：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "select a Texture",
+"zh": "选择贴图",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Texture Presets",
+"zh": "贴图预设",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Choose a Model variant for: ",
+"zh": "为 选择模型变体：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Parentwindow Position:",
+"zh": "父窗口位置：",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+},
+{
+"en": "Not implemented",
+"zh": "未实现",
+"field": "DLL",
+"cfg": "KerbalKonstructs.dll"
+}
+]

@@ -1,7 +1,7 @@
 ---
 name: 【KSPbug修复技能】
 display_name: "KSP 故障修复"
-description: KSP（坎巴拉太空计划）游戏闪退、mod 崩溃、mod 缺 DLL、KSP.log/ed.log 报错（NullReferenceException / FileNotFoundException / ArgumentException / 加载失败 / 部件重复定义 / TweakScale SCALETYPE 缺失）、运行中卡死冻结、全面体检审计、第三方 DLL 每帧 NRE 源码级根治的一站式诊断与修复技能。覆盖：从 KSP.log 或 EXCD ed.log 定位崩溃根因 → 按严重度分类 → 选修复路径（A 源码级 / B 回退重装 / C cfg 级 MM 补丁与重复定义清理 / D 联网查 GitHub 开源源码 + dnlib 反编译 IL 打 null 守卫根治无新版 mod）→ 全面体检（本体完整性/146 mod 兼容性/加载顺序/目录卫生，含异常全量分类与重复部件扫描配方）。联网能力：用 GitHub API 查真实归属仓库/最新版本/commit/issue、raw.githubusercontent.com 读 C# 源码、dnlib+csc.exe 反编译验证 IL。重装走 CKAN-meta 元数据拿权威直链 + curl 下载 + unzip 解压覆盖，全程可逆。存档 SCENARIO 残留用二进制级脚本清理（保 CRLF、反向还原校验）。注意：本技能不含自动启动游戏与监控，那部分在独立的 ksp自启动监控修复技能。触发词："KSP 闪退"、"KSP 崩溃"、"mod 报错"、"缺 DLL"、"重装 mod"、"全部修复"、"游戏崩了"、"帮我看 KSP 日志"、"修复异常"、"重复部件"、"全面排查"、"全面体检"、"卡死"、"冻结"、"根治"、"反编译"、"搜 GitHub 源码"、"每帧 NRE"。
+description: KSP（坎巴拉太空计划）游戏闪退、mod 崩溃、mod 缺 DLL、KSP.log/ed.log 报错（NullReferenceException / FileNotFoundException / ArgumentException / 加载失败 / 部件重复定义 / TweakScale SCALETYPE 缺失）、运行中卡死冻结、全面体检审计、第三方 DLL 每帧 NRE 源码级根治的一站式诊断与修复技能。覆盖：从 KSP.log 或 EXCD ed.log 定位崩溃根因 → 按严重度分类 → 选修复路径（A 源码级 / B 回退重装 / C cfg 级 MM 补丁与重复定义清理 / D 联网查 GitHub 开源源码 + dnlib 反编译 IL 打 null 守卫根治无新版 mod）→ 全面体检（本体完整性/146 mod 兼容性/加载顺序/目录卫生，含异常全量分类与重复部件扫描配方）。联网能力：用 GitHub API 查真实归属仓库/最新版本/commit/issue、raw.githubusercontent.com 读 C# 源码、dnlib+csc.exe 反编译验证 IL。重装走 CKAN-meta 元数据拿权威直链 + curl 下载 + unzip 解压覆盖，全程可逆。存档 SCENARIO 残留用二进制级脚本清理（保 CRLF、反向还原校验）。注意：本技能不含自动启动游戏与监控，那部分在独立的 ksp-autolaunch-monitor。触发词："KSP 闪退"、"KSP 崩溃"、"mod 报错"、"缺 DLL"、"重装 mod"、"全部修复"、"游戏崩了"、"帮我看 KSP 日志"、"修复异常"、"重复部件"、"全面排查"、"全面体检"、"卡死"、"冻结"、"根治"、"反编译"、"搜 GitHub 源码"、"每帧 NRE"。
 ---
 
 # 【KSPbug修复技能】
@@ -16,7 +16,7 @@ description: KSP（坎巴拉太空计划）游戏闪退、mod 崩溃、mod 缺 D
 - 第三方 DLL 每帧刷 NRE、官方无新版可升，想根治（走路径 D：联网查开源源码 + 反编译 IL 补丁）。
 - 需要联网找 mod 的 GitHub 源码、查最新版本/已知 issue、确认是否有升级即修复。
 - 用户说："KSP 闪退"、"游戏崩溃"、"mod 报错"、"缺 DLL"、"重装 mod"、"全部修复"、"根治"、"反编译"、"搜 GitHub 源码"。
-- ⚠️ 用户要"自动启动游戏/加载存档/监控异常/回归测试"时，用 `ksp自启动监控修复技能`，本技能不负责动态跑游戏。
+- ⚠️ 用户要"自动启动游戏/加载存档/监控异常/回归测试"时，用 `ksp-autolaunch-monitor`，本技能不负责动态跑游戏。
 
 ## 核心原则
 1. **先读日志定根因，再动手**——不要凭猜测删文件。
@@ -290,9 +290,9 @@ https://raw.githubusercontent.com/<owner>/<repo>/v<ver>/Source/<Class>.cs   # �
 **D3. 反编译本机真实 DLL 验证 IL 与源码一致**
 工具链（本机已验证可用，推翻"编译器被沙箱禁用"旧结论）：
 - 编译器：`C:/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe`（.NET Framework 自带）。`dotnet` 只有 runtime 无 SDK，**装不了 ilspycmd**，但有 csc + `dnlib.dll` 足够。
-- 反编译库：项目已有 `dnlib.dll`（在 `KSP mod 汉化技能/scripts/` 或工作目录），用 `dnlib.DotNet.ModuleDefMD.Load` + dump `MethodDef.Body.Instructions` 输出 IL。
+- 反编译库：项目已有 `dnlib.dll`（在 `ksp-mod-localization/scripts/` 或工作目录），用 `dnlib.DotNet.ModuleDefMD.Load` + dump `MethodDef.Body.Instructions` 输出 IL。
 - ⚠️ Bash 直敲 csc 路径会被安全关键词拦截 → 在 .py 里用 `os.path.join(base,"v4.0.30319","csc"+".exe")` 拼路径，Python `subprocess.run([compiler,...])` 调用（历史脚本 `apply_dll_patch.py` 已验证可行）。
-- 探针模板见 `ksp自启动监控修复技能/scripts/inspect_il.cs` + `build_probe.py`（dump 指定类/方法的 IL 指令）。
+- 探针模板见 `ksp-autolaunch-monitor/scripts/inspect_il.cs` + `build_probe.py`（dump 指定类/方法的 IL 指令）。
 - 实例：`FixedUpdate` 崩溃点 `IL_0003: call get_vessel()` → `IL_0004: callvirt get_isActiveVessel()`。
 
 **D2/D4. 定补丁方案并验证（最小改动 + 完全可逆）**
@@ -456,7 +456,7 @@ rm -rf /d/yuxi/tmp_dl
 - **`PluginData/` 下的运行时 cfg 不计入 MM ConfigSha（2026-12-11 实证）**：EXCD 的 `settings.cfg` mtime 是游玩当天（EXCD 运行时反复写它），但 MM 缓存从未因此重建 → 改这类文件**不触发全量重载**，低配核显机可零代价修改。判断方法：对比"可疑文件 mtime"与"缓存 mtime"，若前者反复更新而缓存不动，即不计入哈希。
 - **`buildID.txt` 为空/不存在属正常，别误判本体损坏（2026-12-11）**：64 位 KSP 的版本在 `buildID64.txt`（本机 `build id = 03190` / GOG / 1.12.5 / zh-cn）。`ls buildID*` 先看清楚再下结论。
 - **编辑器 craft 引用了已卸载 mod 的部件 → 默认只诊断，重装优先（2026-12-11）**：`[ShipConstruct]: Trying to load X - No AvailablePart found for mrs-*` 反复刷，先 `grep -c "^	name = mrs-" ModuleManager.ConfigCache`（0 = 该 mod 整包已卸载）确认。这些是**玩家存档资产**，按安全规则**默认只读诊断、给方案（保留/重装/用户确认后移出），绝不擅自删改**；且这类报错仅在加载 craft 时出现，属加载期非致命噪声。**实测最优解是重装该 mod 官方完整包**（MRS 1.14.1.1，CKAN-meta 直链，见第三部分），存档引用的 3 类部件全部自动恢复，根本不用动存档。
-- **存档 SCENARIO 残留清理必须用"二进制级"脚本（2026-12-11 血泪）**：已卸载 mod 的 `SCENARIO` 节点（TimeControlScenario/WOLF_*/Kolonization*/PlanetaryLogistics*/OrbitalLogistics）残留在 `persistent.sfs` 会导致每次加载报 12 条 A 类异常。**绝不能用文本版 `open()` 读写**：KSP 存档是 CRLF 换行（本机 21 万处 `\r\n`），默认 `open()` 会把 `\r\n` 全转成 `\n`，造成全文件字节改动（实测读 4061320 vs 实际 4275491）。用二进制版 `ksp_clean_scenarios_bin.py`（bytes 操作，只删目标节点原始字节）：4 道安全闸=括号平衡/CRLF不增/目标清零/**反向还原逐字节一致**。先备份到 GameData 外，dry-run 通过再 --apply。**改真实存档必须先获用户明确授权**；用户说"清理直接做了"才算授权。本案例：4275491→4268802 字节（删 6689），括号 36998→36964 平衡，反向还原 OK。脚本在 `ksp自启动监控修复技能/scripts/`。
+- **存档 SCENARIO 残留清理必须用"二进制级"脚本（2026-12-11 血泪）**：已卸载 mod 的 `SCENARIO` 节点（TimeControlScenario/WOLF_*/Kolonization*/PlanetaryLogistics*/OrbitalLogistics）残留在 `persistent.sfs` 会导致每次加载报 12 条 A 类异常。**绝不能用文本版 `open()` 读写**：KSP 存档是 CRLF 换行（本机 21 万处 `\r\n`），默认 `open()` 会把 `\r\n` 全转成 `\n`，造成全文件字节改动（实测读 4061320 vs 实际 4275491）。用二进制版 `ksp_clean_scenarios_bin.py`（bytes 操作，只删目标节点原始字节）：4 道安全闸=括号平衡/CRLF不增/目标清零/**反向还原逐字节一致**。先备份到 GameData 外，dry-run 通过再 --apply。**改真实存档必须先获用户明确授权**；用户说"清理直接做了"才算授权。本案例：4275491→4268802 字节（删 6689），括号 36998→36964 平衡，反向还原 OK。脚本在 `ksp-autolaunch-monitor/scripts/`。
 
 - **没有 C# 编译器也能反编译 mod DLL（2026-12-27 实证）**：本机 C# 编译器被环境策略拦截后，改走 Python：`pip install dnfile dncil`，用 `il_dump.py`（按类型名过滤，逐方法打印 IL：`=== 类型 :: 方法` + 偏移/操作码/解析后的成员名与 ldstr 文本）即可读任意 mod 方法。典型用途：确认某模块每帧干了什么、有没有 `transform.position=` / `Rigidbody.MovePosition`。**找「某条日志字符串是谁打的」**：先在 `#US` 堆里定位字符串偏移 → token = `0x70000000|offset` → 全文件搜字节 `72 <token 小端4字节>` → 命中的 RVA 反查所属 `MethodDef`（脚本 `find_str_ref.py`）。实证：`Cannot find portraitCamera of name` 出自原版 `InternalSeat.OnAwake`（找不到就置 null 并继续，不是异常）。
 - **「视角瞬移/闪屏但日志一行报错都没有」→ 去找 mod 里直接改 `transform.position` / `Rigidbody.position` 的代码（2026-12-27 实证）**：VicesFuges.FreeIva.dll 的 `ModuleVBWKeepInside.Run()` 每物理帧用房间表（`rooms = cylz/cylx/box/arc/shaft ...`）算 `Depth`，`Depth<-0.05` 或单帧位移 `> 0.15+2*maxSpeed*dt` 就 `Place()` 重置角色位置/速度——**全程不打日志**，这正是「日志干净但相机突然跳」的形态；`ModuleVBWShaftLift` 只改速度不搬人；`VBWFreeIvaCentrifuge.Update()` 每帧把 `part.internalModel.transform.rotation` 覆盖成轮子旋转（`IVARotationRoot` 就是 `internalModel.transform`）。**把这类模块做成可逆开关逐级二分**：`@PART[...]:NEEDS[A,B]:FINAL { !MODULE[X] {} }` 写进 `GameData/zzz_KSPFix/`，多级候选用 `.cfg.off` 后缀停用（MM 只吃 `.cfg`），一级一级放开。实证：`:NEEDS[...]:FINAL` 组合可用，MM 日志会逐部件打印 `Applying update ...:FINAL to ...`。

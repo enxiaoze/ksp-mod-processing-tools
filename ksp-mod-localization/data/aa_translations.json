@@ -1,0 +1,1367 @@
+[
+ {
+  "en": "Hotkeys manager",
+  "zh": "快捷键管理器",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Starting",
+  "zh": "启动中",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Stopping",
+  "zh": "停止中",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Thread was stopped",
+  "zh": "线程已停止",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Thrust balancing disabled",
+  "zh": "推力平衡已禁用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Thrust balancing enabled",
+  "zh": "推力平衡已启用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Flight model",
+  "zh": "飞行模型",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "pitch trainer",
+  "zh": "俯仰训练器",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "roll trainer",
+  "zh": "横滚训练器",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "yaw trainer",
+  "zh": "偏航训练器",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "lift trainer",
+  "zh": "升力训练器",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "slide trainer",
+  "zh": "平移训练器",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Director controller",
+  "zh": "指挥控制器",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Pitch ang acc controller",
+  "zh": "俯仰角加速度控制器",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Yaw ang acc controller",
+  "zh": "偏航角加速度控制器",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Roll ang acc controller",
+  "zh": "横滚角加速度控制器",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Pitch ang vel controller",
+  "zh": "俯仰角速度控制器",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Roll ang vel controller",
+  "zh": "横滚角速度控制器",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Yaw ang vel controller",
+  "zh": "偏航角速度控制器",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Mouse Director",
+  "zh": "鼠标指挥",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Mouse Director enabled",
+  "zh": "鼠标指挥 已启用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Mouse Director disabled",
+  "zh": "鼠标指挥 已禁用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Cruise Flight controller",
+  "zh": "巡航飞行控制器",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Cruise Flight enabled",
+  "zh": "巡航飞行 已启用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Cruise Flight disabled",
+  "zh": "巡航飞行 已禁用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Waypoint reached",
+  "zh": "已到达航点",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Can't pick waypoint when the Cruise Flight controller is disabled",
+  "zh": "巡航飞行控制器已禁用时无法选取航点",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "No target to select",
+  "zh": "没有可选取的目标",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "target {0} is not landed",
+  "zh": "目标 {0} 未着陆",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "[AtmosphereAutopilot] target lat {0} lon {1}",
+  "zh": "[AtmosphereAutopilot] 目标 纬度 {0} 经度 {1}",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Waypoint now {0}",
+  "zh": "当前航点 {0}",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "No waypoint available",
+  "zh": "无可用航点",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "[AtmosphereAutopilot] waypoint lat {0} lon {1}",
+  "zh": "[AtmosphereAutopilot] 航点 纬度 {0} 经度 {1}",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Waypoint selected",
+  "zh": "已选取航点",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Pick waypoint",
+  "zh": "选取航点",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "desired course",
+  "zh": "期望航向",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "WPT ",
+  "zh": "航点 ",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": " km",
+  "zh": " 千米",
+  "dll": "AtmosphereAutopilot.UI.dll"
+ },
+ {
+  "en": "map:",
+  "zh": "地图：",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "from:",
+  "zh": "来自：",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Can't select target when the Cruise Flight controller is disabled",
+  "zh": "巡航飞行控制器已禁用时无法选取目标",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Can't select waypoint when the Cruise Flight controller is disabled",
+  "zh": "巡航飞行控制器已禁用时无法选取航点",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Vertical motion",
+  "zh": "垂直运动",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Advanced options",
+  "zh": "高级选项",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "CF key input mode disabled",
+  "zh": "巡航飞行键位输入模式 已禁用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "CF key input mode enabled",
+  "zh": "巡航飞行键位输入模式 已启用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Vertical motion control disabled",
+  "zh": "垂直运动控制 已禁用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Vertical motion control enabled",
+  "zh": "垂直运动控制 已启用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Altitude control",
+  "zh": "高度控制",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Vertical speed control",
+  "zh": "垂直速度控制",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Flight path angle control",
+  "zh": "航迹角控制",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "course = ",
+  "zh": "航向 = ",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Altitude = ",
+  "zh": "高度 = ",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Vert speed = ",
+  "zh": "垂直速度 = ",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "FPA = ",
+  "zh": "航迹角 = ",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "ang vel = ",
+  "zh": "角速度 = ",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "ang acc = ",
+  "zh": "角加速度 = ",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "AoA = ",
+  "zh": "迎角 = ",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "AoA-hold controller",
+  "zh": "迎角保持控制器",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "AoA-hold enabled",
+  "zh": "迎角保持 已启用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "AoA-hold disabled",
+  "zh": "迎角保持 已禁用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Pitch moderation disabled",
+  "zh": "俯仰抑制 已禁用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Pitch moderation enabled",
+  "zh": "俯仰抑制 已启用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Prograde thrust controller",
+  "zh": "顺推推力控制器",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Speed control disabled",
+  "zh": "速度控制 已禁用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Speed control enabled",
+  "zh": "速度控制 已启用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "SPD = ",
+  "zh": "速度 = ",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": " IAS",
+  "zh": " 指示空速",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": " kIAS",
+  "zh": " 节指示空速",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": " kts",
+  "zh": " 节",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": " M",
+  "zh": " 马赫",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": " m/s",
+  "zh": " 米/秒",
+  "dll": "AtmosphereAutopilot.UI.dll"
+ },
+ {
+  "en": "Speed control",
+  "zh": "速度控制",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Sideslip controller",
+  "zh": "侧滑控制器",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "AoA controller",
+  "zh": "迎角控制器",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Standard Fly-By-Wire",
+  "zh": "标准电传操纵",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Standard Fly-By-Wire enabled",
+  "zh": "标准电传操纵 已启用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Standard Fly-By-Wire disabled",
+  "zh": "标准电传操纵 已禁用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Rocket mode disabled",
+  "zh": "火箭模式 已禁用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Rocket mode enabled",
+  "zh": "火箭模式 已启用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Moderation disabled",
+  "zh": "抑制 已禁用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Moderation enabled",
+  "zh": "抑制 已启用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Coord turn disabled",
+  "zh": "协调转弯 已禁用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Coord turn enabled",
+  "zh": "协调转弯 已启用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": " GUI",
+  "zh": " 图形界面",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Autopilot module manager",
+  "zh": "自动驾驶模块管理器",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": " module has no void(Vessel) constructor.",
+  "zh": " 模块没有 void(Vessel) 构造函数。",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "No high-level autopilot modules were found",
+  "zh": "未找到高级自动驾驶模块",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Autopilot module manager enabled",
+  "zh": "自动驾驶模块管理器 已启用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Autopilot module manager disabled",
+  "zh": "自动驾驶模块管理器 已禁用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "MASTER SWITCH",
+  "zh": "主开关",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Craft settings",
+  "zh": "飞行器设置",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Moderate AoA",
+  "zh": "抑制迎角",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Moderate G",
+  "zh": "抑制G力",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Moderate Sideslip",
+  "zh": "抑制侧滑",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Moderate side-G",
+  "zh": "抑制侧向G力",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "pitch rate limit",
+  "zh": "俯仰角速率限制",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "roll rate limit",
+  "zh": "横滚角速率限制",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "yaw rate limit",
+  "zh": "偏航角速率限制",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "director strength",
+  "zh": "指挥强度",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Snap wings to level",
+  "zh": "机翼自动调平",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "picking waypoint",
+  "zh": "正在选取航点",
+  "dll": "AtmosphereAutopilot.UI.dll"
+ },
+ {
+  "en": "fly to waypoint, {0:0.0} km left",
+  "zh": "飞向航点，剩余 {0:0.0} 千米",
+  "dll": "AtmosphereAutopilot.UI.dll"
+ },
+ {
+  "en": "keep direction",
+  "zh": "保持方向",
+  "dll": "AtmosphereAutopilot.UI.dll"
+ },
+ {
+  "en": "ListView is fixed-size",
+  "zh": "ListView is fixed-size",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "ListView is empty",
+  "zh": "ListView is empty",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "index too large",
+  "zh": "index too large",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "{",
+  "zh": "{",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": ", ",
+  "zh": ", ",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "}",
+  "zh": "}",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "capacity must be greater than zero.",
+  "zh": "capacity must be greater than zero.",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "capacity",
+  "zh": "capacity",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "value",
+  "zh": "value",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "value must be greater than or equal to the buffer size.",
+  "zh": "value must be greater than or equal to the buffer size.",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Buffer is full.",
+  "zh": "Buffer is full.",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "shift >= size = ",
+  "zh": "shift >= size = ",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Buffer is empty.",
+  "zh": "Buffer is empty.",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "count",
+  "zh": "count",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "count cannot be greater than the buffer size.",
+  "zh": "count cannot be greater than the buffer size.",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "index",
+  "zh": "index",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "CircularBufferAA Insert at index > size",
+  "zh": "CircularBufferAA Insert at index > size",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "CircularBufferAA RemoveAt index >= size",
+  "zh": "CircularBufferAA RemoveAt index >= size",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "??",
+  "zh": "??",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "hotkey_manager",
+  "zh": "hotkey_manager",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "GameData/AtmosphereAutopilot/Global_settings.txt",
+  "zh": "GameData/AtmosphereAutopilot/Global_settings.txt",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "[AtmosphereAutopilot]: km_Gimbal assembly version ",
+  "zh": "[AtmosphereAutopilot]: km_Gimbal assembly version ",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": " found",
+  "zh": " found",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "km_Gimbal.KM_Gimbal_3",
+  "zh": "km_Gimbal.KM_Gimbal_3",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "enableGimbal",
+  "zh": "enableGimbal",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "enableSmoothGimbal",
+  "zh": "enableSmoothGimbal",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "useExponentGimbal",
+  "zh": "useExponentGimbal",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "expResponseSpeed",
+  "zh": "expResponseSpeed",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "[AtmosphereAutopilot]: km_Gimbal is reflected without errors",
+  "zh": "[大气自动驾驶仪]：km_Gimbal 反射成功，无错误",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "km_Gimbal",
+  "zh": "km_Gimbal",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "",
+  "zh": "",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "[AtmosphereAutopilot]: starting up!",
+  "zh": "[大气自动驾驶仪]：启动中！",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "FerramAerospaceResearch",
+  "zh": "FerramAerospaceResearch",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "[AtmosphereAutopilot]: FAR aerodynamics detected",
+  "zh": "[大气自动驾驶仪]：检测到 FAR 气动力学",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "AtmosphereAutopilot could not bind to FAR FARControllableSurface class",
+  "zh": "AtmosphereAutopilot could not bind to FAR FARControllableSurface class",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "[AtmosphereAutopilot]: reflection crash on ",
+  "zh": "[AtmosphereAutopilot]: reflection crash on ",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": " assembly.",
+  "zh": " assembly.",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "GameData/AtmosphereAutopilot",
+  "zh": "GameData/AtmosphereAutopilot",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "[AtmosphereAutopilot]: new vessel, creating new module map for ",
+  "zh": "[大气自动驾驶仪]：新航天器，正在创建模块映射表：",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "[AtmosphereAutopilot]: vessel switch to ",
+  "zh": "[大气自动驾驶仪]：切换至航天器：",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "[AtmosphereAutopilot]: cleaning modules hash table",
+  "zh": "[大气自动驾驶仪]：正在清理模块哈希表",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "[AtmosphereAutopilot]: removed vessel ",
+  "zh": "[大气自动驾驶仪]：已移除航天器：",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "[AtmosphereAutopilot]: Logical error, not removed from keys",
+  "zh": "[AtmosphereAutopilot]: Logical error, not removed from keys",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "atmosphereautopilotprefabs",
+  "zh": "atmosphereautopilotprefabs",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "AtmosphereAutopilot",
+  "zh": "AtmosphereAutopilot",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "[AtmosphereAutopilot]: No prefabs found, Neo-GUI unavailable",
+  "zh": "[大气自动驾驶仪]：未找到预制件，Neo-GUI 不可用",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "AA_off",
+  "zh": "AA_off",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "AA_on",
+  "zh": "AA_on",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "AtmosphereAutopilot/icon",
+  "zh": "AtmosphereAutopilot/icon",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "AtmosphereAutopilotMainMenu",
+  "zh": "AtmosphereAutopilotMainMenu",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "FARControllableSurface",
+  "zh": "FARControllableSurface",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "/thread.log",
+  "zh": "/thread.log",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Thread was aborted",
+  "zh": "Thread was aborted",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Background thread exception - broken function removed from queue",
+  "zh": "Background thread exception - broken function removed from queue",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "[AtmosphereAutopilot]: PartLoader loader found, injecting mod loaders before it",
+  "zh": "[AtmosphereAutopilot]: PartLoader loader found, injecting mod loaders before it",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "GimbalRearranger",
+  "zh": "GimbalRearranger",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "[AtmosphereAutopilot]: PartLoader loader not found, unable to rearrange gimbals",
+  "zh": "[AtmosphereAutopilot]: PartLoader loader not found, unable to rearrange gimbals",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "PART",
+  "zh": "PART",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "MODULE",
+  "zh": "MODULE",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "name",
+  "zh": "name",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "ModuleGimbal",
+  "zh": "ModuleGimbal",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "[AtmosphereAutopilot]: part '",
+  "zh": "[AtmosphereAutopilot]: part '",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "' config node contains ModuleGimbal, moving it",
+  "zh": "' config node contains ModuleGimbal, moving it",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "KM_Gimbal_3",
+  "zh": "KM_Gimbal_3",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "' config node contains KM_Gimbal_3, moving it",
+  "zh": "' config node contains KM_Gimbal_3, moving it",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "ModuleSurfaceFX",
+  "zh": "ModuleSurfaceFX",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "thrustProviderModuleIndex",
+  "zh": "thrustProviderModuleIndex",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Propeller|Blade",
+  "zh": "Propeller|Blade",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "ModuleControlSurface",
+  "zh": "ModuleControlSurface",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "' config node contains ModuleControlSurface, replacing it",
+  "zh": "' config node contains ModuleControlSurface, replacing it",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "SyncModuleControlSurface",
+  "zh": "SyncModuleControlSurface",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "_",
+  "zh": "_",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "G4",
+  "zh": "G4",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "ListSelector is fixed-size",
+  "zh": "ListSelector is fixed-size",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "ListSelector is read-only",
+  "zh": "ListSelector is read-only",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "x",
+  "zh": "x",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": ":",
+  "zh": ":",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": ": ",
+  "zh": ": ",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "ToString",
+  "zh": "ToString",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "TryParse",
+  "zh": "TryParse",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "[AtmosphereAutopilot]: Deserialization exception in path ",
+  "zh": "[AtmosphereAutopilot]: Deserialization exception in path ",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": " message ",
+  "zh": " message ",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "[AtmosphereAutopilot]: Serialization exception in path ",
+  "zh": "[AtmosphereAutopilot]: Serialization exception in path ",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Parse",
+  "zh": "Parse",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "linmodel:",
+  "zh": "linmodel:",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": ",",
+  "zh": ",",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "G5",
+  "zh": "G5",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "vsize",
+  "zh": "vsize",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "vsize < 1",
+  "zh": "vsize < 1",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "capacity < 1",
+  "zh": "capacity < 1",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "new_capacity",
+  "zh": "new_capacity",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "new_capacity < 1",
+  "zh": "new_capacity < 1",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "{}",
+  "zh": "{}",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "G6",
+  "zh": "G6",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "=======",
+  "zh": "=======",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "G8",
+  "zh": "G8",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "pitch",
+  "zh": "俯仰",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "roll",
+  "zh": "横滚",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "yaw",
+  "zh": "偏航",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "/Resources/control.csv",
+  "zh": "/Resources/control.csv",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "/Resources/v.csv",
+  "zh": "/Resources/v.csv",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "/Resources/acc.csv",
+  "zh": "/Resources/acc.csv",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "/Resources/desire.csv",
+  "zh": "/Resources/desire.csv",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "/Resources/predict.csv",
+  "zh": "/Resources/predict.csv",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "/Resources/aoa.csv",
+  "zh": "/Resources/aoa.csv",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "/Resources/airspd.csv",
+  "zh": "/Resources/airspd.csv",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "/Resources/density.csv",
+  "zh": "/Resources/density.csv",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "/Resources/output.csv",
+  "zh": "/Resources/output.csv",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "The matrix is not square!",
+  "zh": "The matrix is not square!",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "The matrix is singular!",
+  "zh": "The matrix is singular!",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Wrong number of results in solution vector!",
+  "zh": "Wrong number of results in solution vector!",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Matrix dimensions don't agree",
+  "zh": "Matrix dimensions don't agree",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "\r\n",
+  "zh": "\r\n",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Wrong input format!",
+  "zh": "Wrong input format!",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "{0,7:E3}",
+  "zh": "{0,7:E3}",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": " ",
+  "zh": " ",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Wrong dimension of matrix!",
+  "zh": "Wrong dimension of matrix!",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Wrong dimensions of matrix!",
+  "zh": "Wrong dimensions of matrix!",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Matrices must have the same dimensions!",
+  "zh": "Matrices must have the same dimensions!",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "  ",
+  "zh": "  ",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": " \r\n",
+  "zh": " \r\n",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "\r\n ",
+  "zh": "\r\n ",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "|",
+  "zh": "|",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Sprites/Default",
+  "zh": "Sprites/Default",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "#0.0000",
+  "zh": "#0.0000",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Level",
+  "zh": "水平",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Heading",
+  "zh": "航向",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "#0.0",
+  "zh": "#0.0",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Waypoint",
+  "zh": "导航点",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Pick",
+  "zh": "选取",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Tgt",
+  "zh": "目标",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Wpt",
+  "zh": "航点",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Altitude",
+  "zh": "高度",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "V/S",
+  "zh": "升降率",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "FPA",
+  "zh": "航迹角",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Cancelled",
+  "zh": "已取消",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Picked",
+  "zh": "已选取",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "Missed",
+  "zh": "未命中",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "OFF",
+  "zh": "关闭",
+  "dll": "AtmosphereAutopilot.UI.dll"
+ },
+ {
+  "en": "ms",
+  "zh": "ms",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "kts",
+  "zh": "节",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "M",
+  "zh": "M",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "ias",
+  "zh": "ias",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "kias",
+  "zh": "kias",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "GameData/AtmosphereAutopilot/designs/",
+  "zh": "GameData/AtmosphereAutopilot/designs/",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": ".txt",
+  "zh": ".txt",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "(",
+  "zh": "(",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": ")",
+  "zh": ")",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "GUI",
+  "zh": "界面",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "profiles",
+  "zh": "配置",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "save",
+  "zh": "保存",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "del",
+  "zh": "删除",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "settings_wnd",
+  "zh": "settings_wnd",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "moderate_aoa",
+  "zh": "moderate_aoa",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "moderate_sideslip",
+  "zh": "moderate_sideslip",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "moderate_g",
+  "zh": "moderate_g",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "moderate_g_hor",
+  "zh": "moderate_g_hor",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "wing_leveler",
+  "zh": "wing_leveler",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "max_aoa",
+  "zh": "max_aoa",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "max_g",
+  "zh": "max_g",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "max_sideslip",
+  "zh": "max_sideslip",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "max_g_hor",
+  "zh": "max_g_hor",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "ptich_v",
+  "zh": "ptich_v",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "roll_v",
+  "zh": "roll_v",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "yaw_v",
+  "zh": "yaw_v",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "dir_strength",
+  "zh": "dir_strength",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "[AtmosphereAutopilot] coords {0:F4}",
+  "zh": "[AtmosphereAutopilot] coords {0:F4}",
+  "dll": "AtmosphereAutopilot.dll"
+ },
+ {
+  "en": "0.0",
+  "zh": "0.0",
+  "dll": "AtmosphereAutopilot.UI.dll"
+ },
+ {
+  "en": "0.#",
+  "zh": "0.#",
+  "dll": "AtmosphereAutopilot.UI.dll"
+ }
+]
