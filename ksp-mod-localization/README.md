@@ -1,5 +1,7 @@
 # KSP Mod 汉化技能 / KSP Mod Localization Kit
 
+> KSP Mod 汉化工具 / KSP Mod localization toolkit
+
 ## 中文说明
 
 > 一站式 KSP（坎巴拉太空计划）Mod 汉化技能：cfg 文本汉化 + 纯插件 DLL 字符串汉化 + KSP 官方 Localization 节点汉化，并内置「翻译记忆 / 汉化对照表」保障跨 Mod 翻译一致性。
